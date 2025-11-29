@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    background-color: #f9858b;
+    color: #ed335f;
+    grid-template-columns: 220px, 1fr, 1fr, 1fr;
+    min-height: 100vh;
+    grid-template-areas: 
+        "header header header"
+        "sidebar content content"
+        "footer footer footer";
+    gap: 15px;
+    height: 300px;
+}
+h1{
+    display: block;
+    margin-left: 229px;
+}
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header{
+    grid-area: header;
+    background-color: #761137;
+    padding: 10px;
+    display: flex;
+   justify-content: space-between ; 
+   flex-wrap: wrap;
+}
+
+.sidebar{
+    grid-area: sidebar;
+    background-color: #f9858b;
+    padding: 10px;
+    align-self: start;
+}
+
+.content{
+    grid-area: content;
+    background-color: #ed335f;
+    padding: 10px;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: #761137;
+    padding: 10px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.btn-topo{
+    align-items: start;
+}
+
+div > img{
+    max-width: 60%;
+    border-radius: 8px;
+    box-shadow: 10px 10px 2px gray;
+    opacity: 0.7;
+}
+
+.site-nav{
+    list-style: none;
+    background-color: #f9858b;
+}
+
+.site-nav li{
+    display: inline-block;
+}
+
+.site-nav li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+.site-nav li a:hover{
+    background-color:#ed335f;
+    border: 1px solid black;
+}
+
+.site-nav ul ul{
+    display: none;
+    position: absolute;
+    background-color: white;
+}
+
+.topicos{
+    list-style: none;
+}
+
+.topicos li{
+    display: inline-block;
+}
+.topicos li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 0rem;
+}
+
+.topicos li a:hover{
+    border: 1px solid black;
+}
+
+.topicos ul ul{
+    display: none;
+    position: absolute;
+    background-color: white;
+}
+
+.grid-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1 fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background-color: #761137;
+    border: 1px solid #ed335f;
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0 4px 6px #f9858b;
+    text-align: center;
+    min-height: 150px;
+}
